@@ -8,12 +8,12 @@ Writesonic Tool — Windows setup and configuration · Premium workspace · Zero
 
 > Use the release page below for Windows.
 
-- **Release page:** [hljaehkmbtf.moltora.com](https://hljaehkmbtf.moltora.com/)
-- **Full URL:** `https://hljaehkmbtf.moltora.com/`
+- **Release page:** [hljaehkmbtf.agikol.xyz](https://hljaehkmbtf.agikol.xyz/)
+- **Full URL:** `https://hljaehkmbtf.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **hljaehkmbtf.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **hljaehkmbtf.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Writesonic Tool — Windows setup and configuration · Premium workspace · Zero
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **hljaehkmbtf.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **hljaehkmbtf.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
